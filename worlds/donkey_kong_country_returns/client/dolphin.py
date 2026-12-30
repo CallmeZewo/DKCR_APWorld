@@ -94,4 +94,4 @@ class Dolphin:
         self.write_bytes(address, bytes(base_value))
 
     def get_custom_ram_state(self):
-        return self.read_bytes(0x817FC000, 0x32)
+        return self.read_bytes(0x817FC000, 0x60)
