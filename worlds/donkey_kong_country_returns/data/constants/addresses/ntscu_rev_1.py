@@ -1,4 +1,6 @@
-class NTSCUAddresses:
+from . import BaseAddresses
+
+class NTSCUAddresses(BaseAddresses):
     GAME_ID = 0x80000000
     REV_NUMBER = 0x80000007
 
@@ -62,3 +64,15 @@ class NTSCUAddresses:
     ON_WORLD_MAP = 0x8081ad60
 
     PLAYER_COUNT = 0x8084b1b4
+
+    P1_CONTROLLER_TYPE = 0x805cbd47
+    P2_CONTROLLER_TYPE = 0x805cc3cf
+
+    P1_INPUTS = 0x805cbcea
+    P2_INPUTS = 0x805cc372
+
+    P1_ANALOG_X = 0x805cbd48
+    P1_ANALOG_Y = 0x805cbd4c
+
+    P2_ANALOG_X = 0x805cc3d0
+    P2_ANALOG_Y = 0x805cc3d4

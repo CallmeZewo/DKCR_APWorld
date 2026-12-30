@@ -1,4 +1,6 @@
-class PALAddresses:
+from . import BaseAddresses
+
+class PALAddresses(BaseAddresses):
     GAME_ID = 0x80000000
     REV_NUMBER = 0x80000007
 
@@ -62,3 +64,6 @@ class PALAddresses:
     ON_WORLD_MAP = 0x80819d60
 
     PLAYER_COUNT = 0x8084a1b4
+
+    P1_CONTROLLER_TYPE = 0x805cb1c7
+    P2_CONTROLLER_TYPE = 0x805cb84f
